@@ -1,0 +1,385 @@
+/*
+Filnamn: stillmall.css
+Författare: Apostolos Karamitsas
+Klass: DT058G
+Beskrivning: stillmall filen för visuel design av webbsidan
+*/
+
+
+body{
+    background-color: rgb(255,252,238);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+html {
+    height: 100%;
+    margin: 0;
+}
+
+
+.navContainer{
+    font-family: Georgia;
+    padding: 0 1rem;
+    font-size: 3rem;
+    width: 95%;
+    color: rgb(0, 30, 67);
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    margin: auto; 
+    justify-content: space-between;
+}
+
+.navContainer a{
+    text-decoration: none;
+    color: rgb(0, 30, 67);
+    font-family: georgia;
+    font-weight: bold;
+    font-size: 5rem;
+}
+.menuList{
+    display: flex;
+    gap: 5rem;
+}
+
+.menuList li {
+    display: inline-block;
+}
+
+.menuList a{
+    text-decoration: none;
+    color: rgb(0, 30, 67);
+    font-family: georgia;
+    font-weight: bold;
+    font-size: 3rem;
+    cursor: pointer;
+    border: 1px solid black;
+    border-width: 5px;
+    padding: 5px 10px;
+    border-radius: 10%;
+}
+
+.menuList a:hover{
+    border-color: rgb(33, 72, 155);
+    color: rgb(33, 72, 155);
+}
+
+.mainContainer{
+    font-family: Georgia;
+    text-align: center;
+    flex: 1;
+}
+
+.mainContainer .headline{
+    color: rgb(0, 30, 67);
+    font-weight: bold;
+    font-size: 3.5rem;
+    text-align: center;
+}
+
+.mainContainer .underline{
+    color: rgb(0, 30, 67);
+    font-size: 3rem;
+    margin: 0;
+}
+
+.underline {
+    margin: 0 auto;
+}
+
+#mainfooter{
+    background-color: white;
+    color: rgb(0, 30, 67);
+    width: 100%;
+    min-height: 50px;
+    margin-top: auto;
+    text-align: center;
+}
+
+.popupContainer {
+    display: none;
+    flex-direction: column;
+    color: rgb(0, 30, 67);
+}
+
+.popupWindow{
+    display: none;
+    position: fixed;
+    /* Hittad från en online guide, translate används för att bestäma position i x och y axel  */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+    border: 10px solid rgb(60, 121, 214);
+    border-radius: 5%;
+    padding: 6rem;
+    background-color: rgb(255,252,238);
+}
+
+.popupContainer input[type="submit"] {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgb(60, 121, 214);
+    margin: 1rem;
+    padding: 0.5rem;
+    cursor: pointer;
+    font-size: larger;
+}
+
+.popupContainer input[type="submit"]:hover {
+    background-color: rgb(73, 130, 214);
+}
+
+.popupContainer input[type="text"], input[type="password"], input[type="email"]{
+    margin: 3px;
+    border:3px solid rgb(60, 121, 214);
+    border-radius: 5%;
+    padding: 10px;
+}
+
+.popupContainer input[type="text"]:hover, input[type="password"]:hover, input[type="email"]:hover{
+    border:3px solid rgb(122, 160, 218);
+
+}
+
+#closeFormButton , #closeGroupFormButton{
+    position: absolute;
+    background: transparent;
+    box-shadow: 0px 2px 2px black;
+    top: 2%;
+    right: 3%;
+    color: rgb(216, 19, 19);
+    border-radius: 20%;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#closeFormButton:hover ,#closeGroupFormButton:hover {
+    background-color: wheat;
+}
+
+.popupContainer label {
+    color: rgb(0, 30, 67);
+    font-weight: bold;
+    font-size: medium;
+}
+
+.popupContainer h1{
+    color: rgb(0,30,67);
+    top: 0;
+}
+
+
+.groupMenuList {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    list-style: none;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+.groupWindowContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.groupMenuList a{
+    text-decoration: none;
+    list-style: none;
+    color: rgb(0, 30, 67);
+    font-family: georgia;
+    font-weight: bold;
+    font-size: 3rem;
+    cursor: pointer;
+    border: 1px solid black;
+    border-width: 5px;
+    border-radius: 10%;
+}
+
+.groupMenuList a:hover{
+    border-color: rgb(33, 72, 155);
+    color: rgb(33, 72, 155);
+}
+
+#leaderBoard{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#leaderBoard td {
+    padding: 10px 20px;
+    text-align: center;
+}
+
+#question {
+    color: rgb(0, 30, 67);
+    font-family: georgia;
+    font-weight: bold;  
+    font-size: xx-large;
+}
+
+.questionContainer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.quizButtons{
+    margin-top: 1rem;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#question{
+    margin-top: 3rem;
+}
+
+
+#falseButton, #trueButton{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgb(60, 121, 214);
+    margin: 1rem;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    font-size: larger;
+} 
+
+/* Media Querries för responsiv-design */
+
+@media (max-width: 768px){
+
+    .navContainer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 90%;
+    }
+
+    .navContainer a{
+        display: flex;
+        align-items: center ;
+        font-size: 2.5rem;
+        margin: 0;
+    }
+
+    .menuList{
+        gap: 0.3rem;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        width: 100%;
+    }
+    
+    .menuList a{
+        display: inline-block;
+        font-size: 1.5rem;
+        white-space: nowrap;
+        padding: 0.5rem 0.75rem;
+        margin: 0;
+    }
+
+    .mainContainer .headline{
+        font-size: 1.5rem;
+    }
+
+    .mainContainer .underline{
+        font-size: 1rem;
+    }
+
+    .popupWindow{
+        width: 80%;
+        padding: 1rem;
+    }
+
+    .popupContainer input[type="text"], .popupContainer input[type="password"], .popupContainer input[type="email"], .popupContainer input[type="submit"]{
+        width: 90%;
+    } 
+
+    .mainfooter {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1366px) and (min-width:800px){
+    .navContainer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 90%;
+    }
+
+    .navContainer a{
+        display: flex;
+        align-items: center ;
+        font-size: 4rem;
+        margin: 0;
+    }
+
+    .menuList{
+        gap: 1rem;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        width: 100%;
+    }
+    
+    .menuList a{
+        display: inline-block;
+        font-size: 3rem;
+        white-space: nowrap;
+        padding: 1rem 1.5rem;
+        margin: 0;
+    }
+
+    .mainContainer .headline{
+        font-size: 3rem;
+    }
+
+    .mainContainer .underline{
+        font-size: 2rem;
+    }
+
+    .popupWindow{
+        width: 80%;
+        padding: 2rem;
+    }
+
+    .popupContainer input[type="text"], .popupContainer input[type="password"], .popupContainer input[type="email"]{
+        width: 90%;
+    } 
+
+    .popupContainer input[type="submit"]{
+        margin: 0;
+        width: 95%;
+    }
+    .mainfooter{
+        width: 100%;
+    }
+
+    
+
+}
